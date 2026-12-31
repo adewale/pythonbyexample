@@ -20,5 +20,10 @@
     "esbuild": "0.25.12",
     "shiki": "4.4.3",
     "wrangler": "4.162.0"
+  },
+  "overrides": {
+    "miniflare": {
+      "ws": "8.23.4"
+    }
   }
 }
